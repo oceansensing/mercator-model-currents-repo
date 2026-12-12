@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T07:23:15Z",
+ "mode": "full",
+ "fates": {
+  "cur-mercator": "fresh",
+  "uv-mercator": "fresh"
+ },
+ "reasons": {},
+ "built": {
+  "mercator-cur-tiles": true
+ },
+ "withheld": {
+  "cur-mercator": {},
+  "uv-mercator": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "cur-mercator": "cur-mercator20261212T060000Z",
+  "uv-mercator": "uv-mercator20261212T000000Z"
+ }
+}
