@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T13:14:53Z",
+ "mode": "full",
+ "products": {
+  "cur-mercator": {
+   "tile_key": "cur-mercator20261219T120000Z",
+   "held_key": "cur-mercator20261219T060000Z"
+  },
+  "uv-mercator": {
+   "tile_key": "uv-mercator20261219T000000Z"
+  }
+ }
+}

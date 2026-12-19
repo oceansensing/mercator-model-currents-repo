@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "product": "cur-mercator",
+ "title": "Mercator Ocean currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T13:17:48Z",
+ "updated": "2026-12-19T13:17:48Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-19T12:00:00Z",
+  "2026-12-19T18:00:00Z"
+ ],
+ "files": {
+  "cur-mercator-47m-f6h.json": {
+   "bytes": 510966
+  },
+  "cur-mercator-47m.json": {
+   "bytes": 511318,
+   "sha256": "519f3fd6a1337b5213b4a60b7c6dde6d3bf410cbf7af1b20f0d098f3f7ffbd15"
+  },
+  "cur-mercator-avg1000m-f6h.json": {
+   "bytes": 481355
+  },
+  "cur-mercator-avg1000m.json": {
+   "bytes": 481414,
+   "sha256": "7f8e635f62de4f3cd19aaba8f5d99b4f63d601a446774602a1c5fecf1e71925b"
+  },
+  "cur-mercator-avg200m-f6h.json": {
+   "bytes": 497798
+  },
+  "cur-mercator-avg200m.json": {
+   "bytes": 497755,
+   "sha256": "4f9a8bae8c03fed2f929114b0188b9f338ff6a0dabe486fa8084a890dbc0ec08"
+  },
+  "cur-mercator-avg350m-f6h.json": {
+   "bytes": 492200
+  },
+  "cur-mercator-avg350m.json": {
+   "bytes": 492350,
+   "sha256": "66a8b633087d4e5976e82eaa9f9810dead9906a7c5c93bc3a6b3a516804d9a99"
+  },
+  "cur-mercator-bottom-f6h.json": {
+   "bytes": 455693
+  },
+  "cur-mercator-bottom.json": {
+   "bytes": 455925,
+   "sha256": "52090687d878bbd8ec1286bf436f4187ccceb2a1b7525a8a04590d1b4add6bbf"
+  },
+  "cur-mercator-f6h.json": {
+   "bytes": 520472
+  },
+  "cur-mercator.json": {
+   "bytes": 520050,
+   "sha256": "bb3af2e3fe579b9f7880567b55c0f1a9222ec1e130b3c58fe06ee5545065cf00"
+  }
+ },
+ "tiles": {
+  "tiles-cur-mercator": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-f6h": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}
