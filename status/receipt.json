@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T19:20:15Z",
+ "mode": "full",
+ "fates": {
+  "cur-mercator": "fresh",
+  "uv-mercator": "fresh"
+ },
+ "reasons": {},
+ "built": {
+  "mercator-cur-tiles": true
+ },
+ "withheld": {
+  "cur-mercator": {},
+  "uv-mercator": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "cur-mercator": "cur-mercator20261226T180000Zh+48-24u20261226T062738Z",
+  "uv-mercator": "uv-mercator20261226T000000Zh+48-24u20261226T033253Z"
+ }
+}

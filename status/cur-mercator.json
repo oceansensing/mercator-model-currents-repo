@@ -1,0 +1,213 @@
+{
+ "schema": 1,
+ "product": "cur-mercator",
+ "title": "Mercator Ocean currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:20:15Z",
+ "began": "2026-12-26T19:16:22Z",
+ "updated": "2026-12-26T19:20:15Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T18:00:00Z",
+  "2026-12-27T00:00:00Z"
+ ],
+ "files": {
+  "cur-mercator-47m-f6h.json": {
+   "bytes": 511566
+  },
+  "cur-mercator-47m.json": {
+   "bytes": 514818,
+   "sha256": "46a13eafc2418723a298cda48ebb12cd92a3e3dffd16b5fff34e3376b82aa0ed"
+  },
+  "cur-mercator-47m.v20261226T1800Z.json": {
+   "bytes": 512274
+  },
+  "cur-mercator-47m.v20261227T0000Z.json": {
+   "bytes": 511572
+  },
+  "cur-mercator-47m.v20261228T1800Z.json": {
+   "bytes": 512647
+  },
+  "cur-mercator-avg1000m-f6h.json": {
+   "bytes": 481294
+  },
+  "cur-mercator-avg1000m.json": {
+   "bytes": 484453,
+   "sha256": "70671ac6c9b7240623b6b2cd8ae5c5fcbc13733e01c6d80cab047e0cc2ec4a93"
+  },
+  "cur-mercator-avg1000m.v20261226T1800Z.json": {
+   "bytes": 481759
+  },
+  "cur-mercator-avg1000m.v20261227T0000Z.json": {
+   "bytes": 481300
+  },
+  "cur-mercator-avg1000m.v20261228T1800Z.json": {
+   "bytes": 481312
+  },
+  "cur-mercator-avg200m-f6h.json": {
+   "bytes": 497836
+  },
+  "cur-mercator-avg200m.json": {
+   "bytes": 501350,
+   "sha256": "14c8261c30c365699486f6d96cdcfa13ab8b41591a006507227eeccc041ad42c"
+  },
+  "cur-mercator-avg200m.v20261226T1800Z.json": {
+   "bytes": 498686
+  },
+  "cur-mercator-avg200m.v20261227T0000Z.json": {
+   "bytes": 497842
+  },
+  "cur-mercator-avg200m.v20261228T1800Z.json": {
+   "bytes": 497895
+  },
+  "cur-mercator-avg350m-f6h.json": {
+   "bytes": 492436
+  },
+  "cur-mercator-avg350m.json": {
+   "bytes": 495607,
+   "sha256": "49098a240b2329a59ca58e002738fc6de1040fb11febbc346a62b9855cf45bd1"
+  },
+  "cur-mercator-avg350m.v20261226T1800Z.json": {
+   "bytes": 492943
+  },
+  "cur-mercator-avg350m.v20261227T0000Z.json": {
+   "bytes": 492442
+  },
+  "cur-mercator-avg350m.v20261228T1800Z.json": {
+   "bytes": 492200
+  },
+  "cur-mercator-bottom-f6h.json": {
+   "bytes": 456150
+  },
+  "cur-mercator-bottom.json": {
+   "bytes": 458723,
+   "sha256": "030222442313e7b25f6e09eec9bf8c50ca0f335eb8bac285db630a3fd822e46f"
+  },
+  "cur-mercator-bottom.v20261226T1800Z.json": {
+   "bytes": 456089
+  },
+  "cur-mercator-bottom.v20261227T0000Z.json": {
+   "bytes": 456156
+  },
+  "cur-mercator-bottom.v20261228T1800Z.json": {
+   "bytes": 456393
+  },
+  "cur-mercator-f6h.json": {
+   "bytes": 522151
+  },
+  "cur-mercator.json": {
+   "bytes": 526041,
+   "sha256": "b45d2d87263d4ce93a1d377cdd88b6b913b0d37f9080c9bfabe619e34b63f748"
+  },
+  "cur-mercator.v20261226T1800Z.json": {
+   "bytes": 523617
+  },
+  "cur-mercator.v20261227T0000Z.json": {
+   "bytes": 522157
+  },
+  "cur-mercator.v20261228T1800Z.json": {
+   "bytes": 520521
+  }
+ },
+ "tiles": {
+  "tiles-cur-mercator": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-47m.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg1000m.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg200m.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-avg350m.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-bottom.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator-f6h": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator.v20261227T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-cur-mercator.v20261228T1800Z": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}
